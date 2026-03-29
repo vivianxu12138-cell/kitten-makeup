@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Quicksand', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --color-cream: #faf8f5;
+  --color-cream-dark: #f0ebe3;
+  --color-sage: #9caf9a;
+  --color-sage-muted: #c5d1c2;
+  --color-dusty-rose: #d4a5a5;
+  --color-dusty-rose-deep: #c48989;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+#root {
+  min-height: 100svh;
+  width: 100%;
+  font-size: 22px;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (min-width: 640px) {
+  #root {
+    font-size: 24px;
+  }
+}
